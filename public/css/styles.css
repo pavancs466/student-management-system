@@ -1,0 +1,24 @@
+:root { --navy: #142c4d; --blue: #2563eb; --bg: #f3f6fb; }
+body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color: #1e293b; }
+.app-bg { background: var(--bg); min-height: 100vh; }
+.topbar { background: var(--navy); min-height: 66px; }
+.brand-mark { display:inline-grid; place-items:center; width:30px; height:30px; margin-right:8px; border-radius:9px; background:#3b82f6; color:white; }
+.login-wrap { min-height: calc(100vh - 130px); display:grid; place-items:center; }
+.login-card { width:min(100%, 470px); border-radius:20px; }
+.login-icon { display:grid; place-items:center; width:64px; height:64px; margin:auto; border-radius:18px; background:#eaf1ff; font-size:30px; }
+.form-control, .form-select { border-color:#dbe3ef; }
+.form-control:focus, .form-select:focus { border-color:#7da6ff; box-shadow:0 0 0 .2rem #2563eb18; }
+.demo-box { background:#f5f8fd; border:1px solid #e6edf7; border-radius:12px; padding:14px; line-height:1.8; }
+.sidebar { border-radius:16px; position:sticky; top:18px; }
+.sidebar .nav-link { color:#526176; border-radius:9px; padding:10px 12px; margin:2px 0; font-weight:500; }
+.sidebar .nav-link:hover, .sidebar .nav-link.active { color:#1d4ed8; background:#eaf1ff; }
+.panel-card, .stat-card { border:0; border-radius:15px; box-shadow:0 3px 16px rgba(15, 35, 70, .045); }
+.stat-card { padding:20px; height:100%; }
+.stat-number { font-size:1.8rem; font-weight:750; letter-spacing:-.04em; }
+.table thead th { color:#64748b; font-size:.78rem; text-transform:uppercase; letter-spacing:.04em; font-weight:650; border-bottom-color:#e8edf4; }
+.table td { vertical-align:middle; }
+.empty-state { border:1px dashed #cbd5e1; border-radius:14px; padding:30px; text-align:center; color:#64748b; background:#fff; }
+@media(max-width:991px){ .sidebar{position:static;} }
+.stat-card { display:block; }
+.table-actions { white-space:nowrap; }
+.password-box { font-family:ui-monospace, SFMono-Regular, Menlo, monospace; user-select:all; }
